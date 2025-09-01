@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		3A23F0292E654D6F00C7FCCD /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 3A23F0282E654D6400C7FCCD /* README.md */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		3A23F00A2E64B25300C7FCCD /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +31,7 @@
 		3A23EFFC2E64B25200C7FCCD /* UnitConversion.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = UnitConversion.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		3A23F0092E64B25300C7FCCD /* UnitConversionTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = UnitConversionTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		3A23F0132E64B25300C7FCCD /* UnitConversionUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = UnitConversionUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		3A23F0282E654D6400C7FCCD /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -75,6 +80,7 @@
 		3A23EFF32E64B25200C7FCCD = {
 			isa = PBXGroup;
 			children = (
+				3A23F0282E654D6400C7FCCD /* README.md */,
 				3A23EFFE2E64B25200C7FCCD /* UnitConversion */,
 				3A23F00C2E64B25300C7FCCD /* UnitConversionTests */,
 				3A23F0162E64B25300C7FCCD /* UnitConversionUITests */,
@@ -212,6 +218,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3A23F0292E654D6F00C7FCCD /* README.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
